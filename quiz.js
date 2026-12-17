@@ -21,7 +21,7 @@ async function loadQuestions() {
         quizTitle.textContent = category + " Quiz";
 
         const response = await fetch(
-            `http://localhost:5000/api/questions/${encodeURIComponent(category)}`
+            `https://online-quiz-and-examination-system-244p.onrender.com${encodeURIComponent(category)}`
         );
 
         if (!response.ok) {
