@@ -2,11 +2,9 @@
 const express = require("express");
 const mongoose = require("mongoose");
 const cors = require("cors");
-const dns = require("dns");
+
 const bcrypt = require("bcryptjs");
 const Question = require("./models/Question");
-
-dns.setServers(["8.8.8.8", "8.8.4.4"]);
 
 require("dotenv").config();
 
