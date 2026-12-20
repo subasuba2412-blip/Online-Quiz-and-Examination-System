@@ -20,9 +20,11 @@ async function loadQuestions() {
 
         quizTitle.textContent = category + " Quiz";
 
+        
         const response = await fetch(
-            `https://online-quiz-and-examination-system-244p.onrender.com${encodeURIComponent(category)}`
+            `https://online-quiz-and-examination-system-244p.onrender.com/api/questions/${encodeURIComponent(category)}`
         );
+
 
         if (!response.ok) {
             throw new Error("Unable to fetch questions.");
