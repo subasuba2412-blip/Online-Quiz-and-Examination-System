@@ -147,6 +147,7 @@ button:hover {
     border-radius: 12px;
     box-shadow: 0 5px 20px #17203310;
     transition: 0.3s;
+    color: #0f766e;
 }
 
 .quiz-card:hover {
